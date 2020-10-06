@@ -10,9 +10,9 @@ Welcome to the Pymes2020-PAVII wiki!
 * Descarga el instalador [aquí](https://git-scm.com/download/win)
 * En el folder Git busca Git Bash.vbs y ábrelo, esto va a abrir la consola.
 * Configura tu nombre de usuario con el siguiente comando (cambia Nombre por tu nombre de usuario de github)
-git config --global user.name "Nombre"
+> git config --global user.name "Nombre"
 * Configura tu email con el siguiente comando (cambia email por el email con el que tienes tu cuenta de github)
-git config --global user.email "email"
+> git config --global user.email "email"
 
 **### Mac**
 
