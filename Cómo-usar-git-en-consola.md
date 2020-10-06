@@ -1,7 +1,7 @@
 Welcome to the Pymes2020-PAVII wiki!
 
 
-**# ## ### Instalación**
+**# Instalación**
 
 ***
 
@@ -22,7 +22,10 @@ sudo yum install git-all o sudo apt-get install git-all
 ***
 
 **## Clona el proyecto**
+
 Tienes que hacer fork del proyecto, ve a https://github.com/omegaup/omegaup y haz clic en el botón que dice Fork
 En tu consola haz git clone https://github.com/nombre/omegaup.git (cambia nombre por tu username de github)
+
 **## Actualiza tu copia local**
+
 ¡Estás listo! Ahora sigue los pasos de este artículo https://github.com/omegaup/omegaup/wiki/C%C3%B3mo-actualizar-tu-copia-local-de-omegaup-antes-de-hacer-cambios
