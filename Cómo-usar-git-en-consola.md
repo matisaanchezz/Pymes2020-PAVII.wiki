@@ -20,7 +20,7 @@ Es muy probable que ya lo tengas instalado, para revisar abre la consola (Termin
 
 **### Linux**
 
-sudo yum install git-all o sudo apt-get install git-all
+> sudo yum install git-all o > sudo apt-get install git-all
 
 ***
 
