@@ -6,6 +6,7 @@ Welcome to the Pymes2020-PAVII wiki!
 ***
 
 **### Windows**
+
 Descarga el instalador aquí
 En el folder Git busca Git Bash.vbs y ábrelo, esto va a abrir la consola.
 Configura tu nombre de usuario con el siguiente comando (cambia Nombre por tu nombre de usuario de github)
@@ -14,9 +15,11 @@ Configura tu email con el siguiente comando (cambia email por el email con el qu
 git config --global user.email "email"
 
 **### Mac**
+
 Es muy probable que ya lo tengas instalado, para revisar abre la consola (Terminal) y haz git --version si esto te regresa algo como git version 2.3.2 (los números pueden ser diferentes), ya lo tienes listo para comenzar. Si no hay ningún número, busca cómo hacerlo aquí
 
 **### Linux**
+
 sudo yum install git-all o sudo apt-get install git-all
 
 ***
